@@ -41,9 +41,6 @@ export default function ContactFormApp() {
       <div className="mx-auto w-full max-w-2xl">
         <header className="mb-6">
           <h1 className="text-2xl font-semibold text-slate-900">Contact Form</h1>
-          <p className="mt-1 text-sm text-slate-600">
-            Enter your information and submit to see it displayed below.
-          </p>
         </header>
 
         <div className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200">
